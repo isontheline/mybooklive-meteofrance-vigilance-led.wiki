@@ -16,3 +16,6 @@ echo "off" > /sys/class/leds/a3g_led/color
 echo "yes" > /sys/class/leds/a3g_led/blink
 
 echo "no" > /sys/class/leds/a3g_led/blink
+
+## Brightness
+`cat /sys/class/leds/a3g_led/max_brightness`
